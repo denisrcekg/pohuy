@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Установка стиля «Pohuy» для OpenAI Codex CLI одной командой:
-#   curl -fsSL https://raw.githubusercontent.com/smixs/pohuy/main/install-codex.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/denisrcekg/pohuy/main/install-codex.sh | bash
 #
 # Удаление:
 #   ... | bash -s -- --uninstall
@@ -14,7 +14,7 @@
 set -euo pipefail
 
 CODEX_DIR="${CODEX_DIR:-$HOME/.codex}"
-RAW="${RAW:-https://raw.githubusercontent.com/smixs/pohuy/main}"
+RAW="${RAW:-https://raw.githubusercontent.com/denisrcekg/pohuy/main}"
 MODE="${1:-install}"
 
 command -v python3 >/dev/null 2>&1 || { echo "нужен python3"; exit 1; }

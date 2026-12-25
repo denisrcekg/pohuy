@@ -5,7 +5,7 @@
 ## Установка
 
 ```bash
-pi install git:github.com/smixs/pohuy
+pi install git:github.com/denisrcekg/pohuy
 ```
 
 После установки или обновления выполните `/reload`.

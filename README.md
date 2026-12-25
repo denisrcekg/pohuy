@@ -262,13 +262,13 @@ investigation", только сразу ясно.
 
 ```bash
 # Claude Code — плагин
-claude plugin marketplace add smixs/pohuy && claude plugin install pohuy@pohuy
+claude plugin marketplace add denisrcekg/pohuy && claude plugin install pohuy@pohuy
 
 # Cursor / Codex / Windsurf и прочие - через skills registry
-npx skills add smixs/pohuy
+npx skills add denisrcekg/pohuy
 
 # Pi - пакет со скиллом и командой /pohuy
-pi install git:github.com/smixs/pohuy
+pi install git:github.com/denisrcekg/pohuy
 ```
 
 Подробная настройка команды, TUI и источников стиля: [расширение для Pi](./extensions/README.md).
@@ -281,7 +281,7 @@ pi install git:github.com/smixs/pohuy
 всегда — ставь output style, одной командой:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/smixs/pohuy/main/install.sh | bash
+curl -fsSL https://raw.githubusercontent.com/denisrcekg/pohuy/main/install.sh | bash
 ```
 
 Скрипт кладёт [output-styles/pohuy.md](./output-styles/pohuy.md) и скилл в `~/.claude/`,
@@ -296,7 +296,7 @@ curl -fsSL https://raw.githubusercontent.com/smixs/pohuy/main/install.sh | bash
 Та же схема для OpenAI Codex CLI — одной командой:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/smixs/pohuy/main/install-codex.sh | bash
+curl -fsSL https://raw.githubusercontent.com/denisrcekg/pohuy/main/install-codex.sh | bash
 ```
 
 Скрипт дописывает секцию Pohuy в `~/.codex/AGENTS.md` (глобальные инструкции,
@@ -306,7 +306,7 @@ curl -fsSL https://raw.githubusercontent.com/smixs/pohuy/main/install-codex.sh |
 что и в Claude Code. Обновление — та же команда. Снести:
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/smixs/pohuy/main/install-codex.sh | bash -s -- --uninstall
+curl -fsSL https://raw.githubusercontent.com/denisrcekg/pohuy/main/install-codex.sh | bash -s -- --uninstall
 ```
 
 Если хуки не срабатывают — включи их в `~/.codex/config.toml`:
@@ -320,7 +320,7 @@ curl -fsSL https://raw.githubusercontent.com/smixs/pohuy/main/install-codex.sh |
 в TUI, независимый выбор секций промпта и калибр, который переживает рестарт сессии.
 
 ```bash
-pi install git:github.com/smixs/pohuy
+pi install git:github.com/denisrcekg/pohuy
 ```
 
 Подробности: [extensions/README.md](./extensions/README.md).

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Установка output style «Pohuy» для Claude Code одной командой:
-#   curl -fsSL https://raw.githubusercontent.com/smixs/pohuy/main/install.sh | bash
+#   curl -fsSL https://raw.githubusercontent.com/denisrcekg/pohuy/main/install.sh | bash
 #
 # Ставит:
 #   ~/.claude/output-styles/pohuy.md          — постоянный тон (output style)
@@ -10,7 +10,7 @@
 set -euo pipefail
 
 CLAUDE_DIR="${CLAUDE_DIR:-$HOME/.claude}"
-RAW="${RAW:-https://raw.githubusercontent.com/smixs/pohuy/main}"
+RAW="${RAW:-https://raw.githubusercontent.com/denisrcekg/pohuy/main}"
 
 mkdir -p "$CLAUDE_DIR/output-styles" "$CLAUDE_DIR/skills/pohuy/references" "$CLAUDE_DIR/hooks"
 
